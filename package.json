@@ -4,9 +4,9 @@
   "description": "Open-source Google Play & Apple App Store telemetry dashboard built with Next.js 15, TypeScript & Tailwind CSS v4.",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --test tests/*.test.ts"
   },
