@@ -2,6 +2,7 @@
 
 > Open-source **Google Play & Apple App Store Telemetry Dashboard** built with **Next.js 15**, **TypeScript**, and **Tailwind CSS v4** — track live app ratings, iOS/Android version parity drift, sentiment-tagged App Store reviews, store compliance release checklists, and self-hosted SVG README badges with zero paid API keys.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-app--store--pulse.vercel.app-00D2FF?style=flat&logo=vercel&logoColor=white)](https://app-store-pulse.vercel.app)
 [![CI](https://github.com/MIshaqButt/app-store-pulse/actions/workflows/ci.yml/badge.svg)](https://github.com/MIshaqButt/app-store-pulse/actions/workflows/ci.yml)
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-000000?logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -55,8 +56,8 @@ flowchart LR
 Once deployed (e.g., on Vercel), embed live store badges directly in any `README.md`:
 
 ```markdown
-![App Store Rating](https://YOUR-DOMAIN.vercel.app/api/badge?store=ios&id=310633997)
-![Google Play Rating](https://YOUR-DOMAIN.vercel.app/api/badge?store=android&id=com.whatsapp)
+![App Store Rating](https://app-store-pulse.vercel.app/api/badge?store=ios&id=310633997)
+![Google Play Rating](https://app-store-pulse.vercel.app/api/badge?store=android&id=com.whatsapp)
 ```
 
 ---
